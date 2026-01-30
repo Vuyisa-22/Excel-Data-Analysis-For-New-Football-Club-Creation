@@ -1,0 +1,2 @@
+# Excel-Data-Analysis-For-New-Football-Club-Creation
+ultralearnManral is a newly established football club with no existing squad. To build a competitive foundation, player recruitment was driven by data analysis rather than subjective scouting. Using FIFA 2021 player statistics, we analyzed demographics, positions, and performance metrics to identify high-value players for a strong inaugural squad.
